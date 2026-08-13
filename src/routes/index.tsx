@@ -2,11 +2,9 @@ import { memo } from 'react';
 import { Routes, Route } from "react-router-dom";
 import { Homepage } from '../pages/Homepage';
 import { MainView } from '../layout/MainView';
-import { RecipePage } from '../pages/RecipePage';
 import { AboutPage } from '../pages/AboutPage';
 import { PopularRecipes } from '../pages/PopularRecipes';
-import { RecipeSublist } from '../pages/RecipePage/RecipeSublist';
-import { RecipeIngredientPage } from '../pages/RecipeIngredientPage';
+import { RecipeSublist } from '../pages/RecipeSublist';
 import { RecipeDetailPage } from '../pages/RecipeDetailPage';
 import { PantryPage } from '../pages/PantryPage';
 
@@ -31,14 +29,6 @@ export const MainRoute = memo(() => {
                 }
             />
             <Route
-                path='/recipe-information/:slug/:id'
-                element={
-                    <MainView>
-                        <RecipePage />
-                    </MainView>
-                }
-            />
-            <Route
                 path='/recipe/:id'
                 element={
                     <MainView>
@@ -51,14 +41,6 @@ export const MainRoute = memo(() => {
                 element={
                     <MainView>
                         <PantryPage />
-                    </MainView>
-                }
-            />
-            <Route
-                path='/ingredients'
-                element={
-                    <MainView>
-                        <RecipeIngredientPage />
                     </MainView>
                 }
             />

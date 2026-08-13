@@ -13,7 +13,7 @@ export const Headernav = () => {
     const navigate = useNavigate();
     const currentPath = location.pathname;
     const [searchValue, setSearchValue] = useState('');
-    const debouncedSearch = useDebounce(searchValue, 500);
+    const debouncedSearch = useDebounce(searchValue, 1500);
 
     useEffect(() => {
         if (debouncedSearch) {

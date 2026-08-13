@@ -21,7 +21,7 @@ export const RecipeSublist = () => {
     }
     return (
     
-        <article className='w-full max-w-6xl mx-auto pb-20'>
+        <div className='w-full max-w-6xl mx-auto pb-20'>
 
             {recipeList === null ? (
                 <section className="w-full md:h-[700px] items-center flex justify-center">
@@ -39,7 +39,7 @@ export const RecipeSublist = () => {
                 </section>
             ) : (
                 <section>
-                    <h1 className='font-script text-3xl text-amber-800 mb-6'>
+                    <h1 className='font-heading text-2xl font-semibold tracking-tight text-amber-800 mb-6'>
                         {recipeList.length} result{recipeList.length === 1 ? '' : 's'} for &ldquo;{slug}&rdquo;
                     </h1>
                     <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6'>
@@ -72,7 +72,7 @@ export const RecipeSublist = () => {
                 </section>
             )}
 
-        </article>
+        </div>
     )
 };
 

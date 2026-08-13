@@ -8,7 +8,6 @@ import type {
   RecipeInformationType,
 } from "../types/recipeinformation";
 
-// const url_path = "https://api.spoonacular.com/recipes/complexSearch";
 //www.themealdb.com/api/json/v1/1/search.php?s=Arrabiata
 const url_path = "https://www.themealdb.com/api/json/v1/1/search.php";
 //www.themealdb.com/api/json/v1/1/lookup.php?i=52772
@@ -31,23 +30,6 @@ const useGetRecipeInstruction = (
     queryKey: ["getRecipeInstruction", querystring],
     queryFn: async () => {
       const { data } = await axios.get<RecipeInformationType>(
-        `${url_path}?${querystring}`
-      );
-      return data; // <-- return data directly, which has `meals`
-    },
-    enabled: !!querystring,
-  });
-};
-
-const useGetRecipeList = (
-  params: Record<string, string | number | boolean | undefined>
-) => {
-  const querystring = buildQueryString(params);
-
-  return useQuery<RecipeInformationType[]>({
-    queryKey: ["getrecipeList", querystring],
-    queryFn: async () => {
-      const { data } = await axios.get<RecipeInformationType[]>(
         `${url_path}?${querystring}`
       );
       return data; // <-- return data directly, which has `meals`
@@ -158,7 +140,6 @@ const useGetMealsByIngredients = (ingredients: string[]) => {
 
 export {
   useGetRecipeInstruction,
-  useGetRecipeList,
   useGetRecipeById,
   useGetMealsByArea,
   useGetIngredientList,

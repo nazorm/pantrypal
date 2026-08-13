@@ -114,7 +114,7 @@ export const RecipeDetailPage = () => {
             {/* ingredients rail + directions, stacked on mobile */}
             <div className='grid grid-cols-1 lg:grid-cols-[320px_1fr] gap-8 mt-10 items-start'>
                 <aside className='bg-white rounded-2xl shadow-sm p-6 lg:sticky lg:top-6'>
-                    <h2 className='font-script text-3xl text-amber-800 mb-1'>Ingredients</h2>
+                    <h2 className='font-heading text-2xl font-semibold tracking-tight text-amber-800 mb-1'>Ingredients</h2>
                     <p className='text-xs uppercase tracking-widest text-gray-400 mb-5'>
                         {ingredients.length} items
                     </p>
@@ -131,7 +131,7 @@ export const RecipeDetailPage = () => {
                 </aside>
 
                 <section>
-                    <h2 className='font-script text-3xl text-amber-800 mb-6'>Directions</h2>
+                    <h2 className='font-heading text-2xl font-semibold tracking-tight text-amber-800 mb-6'>Directions</h2>
                     <ol className='space-y-5'>
                         {instructions.map((step, index) => (
                             <li key={index} className='flex gap-4'>

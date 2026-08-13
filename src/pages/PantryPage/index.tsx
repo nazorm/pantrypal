@@ -66,7 +66,7 @@ export const PantryPage = () => {
         : matches;
 
     return (
-        <article className='w-full max-w-6xl mx-auto pb-20'>
+        <div className='w-full max-w-6xl mx-auto pb-20'>
             <header className='mb-8'>
                 <h1 className='font-display text-4xl md:text-5xl font-semibold'>
                     What&apos;s in your kitchen?
@@ -152,7 +152,7 @@ export const PantryPage = () => {
             ) : (
                 <section className='mt-10'>
                     <div className='flex flex-wrap items-center justify-between gap-4 mb-6'>
-                        <h2 className='font-script text-3xl text-amber-800'>
+                        <h2 className='font-heading text-2xl font-semibold tracking-tight text-amber-800'>
                             {visibleMatches.length} recipe{visibleMatches.length === 1 ? '' : 's'} you can make
                         </h2>
                         {pantry.length > 1 && (
@@ -213,6 +213,6 @@ export const PantryPage = () => {
                     )}
                 </section>
             )}
-        </article>
+        </div>
     )
 };

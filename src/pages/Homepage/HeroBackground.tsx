@@ -1,4 +1,3 @@
-import React from 'react';
 // import background1 from '../../assets/bg1.mp4';
 import background2 from '../../assets/bg2.mp4';
 // import background3 from '../../assets/bg3.mp4';

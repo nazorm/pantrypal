@@ -20,7 +20,7 @@ export const PopularRecipes = () => {
     const meals = data?.meals ?? [];
 
     return (
-        <article className='w-full max-w-6xl mx-auto pb-20'>
+        <div className='w-full max-w-6xl mx-auto pb-20'>
             <header className='mb-8'>
                 <h1 className='font-display text-4xl md:text-5xl font-semibold'>
                     Popular Recipes
@@ -94,7 +94,7 @@ export const PopularRecipes = () => {
                 </div>
             ) : (
                 <section className='mt-10'>
-                    <h2 className='font-script text-3xl text-amber-800 mb-6'>
+                    <h2 className='font-heading text-2xl font-semibold tracking-tight text-amber-800 mb-6'>
                         {meals.length} {area} recipe{meals.length === 1 ? '' : 's'}
                     </h2>
                     <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6'>
@@ -128,6 +128,6 @@ export const PopularRecipes = () => {
 
    
           
-        </article>
+        </div>
     )
 }
