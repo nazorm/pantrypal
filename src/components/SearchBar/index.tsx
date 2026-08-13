@@ -8,14 +8,14 @@ interface Props {
 }
 export const SearchBar = ({ value, placeholder, onChange }: Props) => {
     return (
-        <div className='w-[180px] md:w-[200px] lg:w-[300px] px-2 bg-gray-100 flex shadow-md rounded-lg flex items-center'>
-            <Search color='black'/>
+        <div className='w-full px-2 bg-gray-100 flex shadow-md rounded-lg items-center'>
+            <Search color='black' className='shrink-0' />
             <input
                 type="text"
                 value={value}
                 onChange={onChange}
                 placeholder={placeholder}
-                className='w-1/2 md:w-3/4 lg:w-full md:w-3/4 text-black p-2 rounded ml-2 placeholder:italic focus:outline-none focus:transparent'
+                className='flex-1 min-w-0 text-black p-2 rounded ml-2 placeholder:italic focus:outline-none focus:transparent'
             />
 
 
